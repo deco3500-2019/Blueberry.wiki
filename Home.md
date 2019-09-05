@@ -1,16 +1,16 @@
-#Caring for young mothers
+# Caring for young mothers
 
-##Introduction
+## Introduction
 This project mainly focus on young mothers and their current situation and issues in society and family. Through the exploration of this domain, three things we aim to achieve by the end of this semester. Firstly, obtain an in-depth understanding of young mother’s current situation in the society and family, such as what their common issues, needs, or requirements are. Secondly, find out a proper way that helps them to solve or alleviate issues they have, such as social technology and mobile technology. Finally, explore potential defects of existing systems like young parent’s programs, and consider and implement the potential improvements to fill these gaps in our design.
  
-##Domain
+## Domain
 When a teenager couple has their baby at ‘inappropriate age’, it can cause a number of issues in their life. For example, based on the analysis of the Fallon’s research (2011) mentioned in the domain research, they might need to stop receiving current or further education, they need to find a job to raise their child without family’s assistance, and they are more likely to gain stress from society and family because of poor financial condition and low employment rate. So, with the high unemployment rate, low income, and low educational level, a number of young parents became a vulnerable group in the society.
  
 However, the domain will mainly focus on young mothers and their common issues. Although assistance might be needed to both parents, it could be much worse to young mothers. Firstly, Annie et al (2013) and Honig (2012) found that young mother has higher risk of having health issues and mental issues, and lack of parenting skills compared with young fathers. Their findings also reveal that three main reasons contribute to those issues, which are social isolation, loneliness, and lack of prenatal care during pregnancy. Moreover, a number of them are more likely to have propensity for violence due to mental illness such as depression (Annie el at., 2013). It might increase the possibility of child abuse in a family. For example, Fallon’s finding in 2011 reveals that the number of child abuse did by young mothers with mental illness comprised 30 percent of the total around the world. So, it is important to consider young mother’s mental and health condition, and reduce the feeling of social isolation and loneliness among them.
  
 On the other hand, a number of researches were analysed in order to find out defects of existing systems/programs, and there are a number of insights. One of the insights from the previous domain research reveals that young mother’s characteristics might highly affect the conduction of young parent programs. For example, Baker et al (2017) finds that they are more likely to feel others’ criticism. So, when there is a face-to-face communication between them and server providers/people who are older than them, they are more likely to feel others’ criticism, which means they might feel vulnerable, stressful, awkward and lacking confidence when they stay with those people. So, it weakens the performance of young parent programs. Moreover, additional researches like Richard et al (1990) and Smith (2010) point out that insufficient financial and political support, insufficient infrastructure, and such conditional constrains as age limit could negatively contribute to a number of young parents are not able to get support from programs.
  
-Design Opportunity & Concept
+## Design Opportunity & Concept
 As mentioned in the previous part, social isolation and loneliness are two of main reasons that contribute to the mental issues; lack of prenatal care is the main reason that causes young mother’s health issues. However, after we discussed about this problem, the first one will be only focused on in this project since it would be better for them to receive medical services in order to solve health issues. So, this project aims to help young mothers to alleviate mental issues by reducing the feeling of social isolation and loneliness.
  
 The domain research shows a number of design opportunities. Firstly, as mentioned above, they are more likely to feel others’ criticism. So, when there is a face-to-face communication between them and server providers/people who are older than them, they are more likely to feel others’ criticism, which means they might feel vulnerable, stressful, awkward and lacking confidence when they stay with those people. So, it is important to provide a peer group environment because they might have similar experience, issues, and family structure, which means it is more relax and stable for them to talk with each other, and finally they might be able to alleviate their stress from family and society or even mental issues.
@@ -21,45 +21,45 @@ Based on all information, we formed a concept that creates a virtual community a
  
 There are four types of audience:
  
-1. 	Sensitive young mother who does not want to get help from programs but they need help from someone they can rely on with relief and comfort.
-2. 	Young mother who wants to make friends with other people who have similar conditions. For example, the same age group, family structure, and experience.
-3. 	Young mother who have stress from family/society, or even has mental issues.
-4. 	Server providers or other people who want to help young mothers. For example, provide suggestions, share experiences, or consultation.
+1. Sensitive young mother who does not want to get help from programs but they need help from someone they can rely on with relief and comfort.
+2. Young mother who wants to make friends with other people who have similar conditions. For example, the same age group, family structure, and experience.
+3. Young mother who have stress from family/society, or even has mental issues.
+4. Server providers or other people who want to help young mothers. For example, provide suggestions, share experiences, or consultation.
  
 Based on the research of the current systems, there is no technology that helping young mothers/young parents to alleviate or solve issues such as mental issues or social disconnection. However, there are a number of young parent programs/institutions that provide support to them. Based on the discussion in the previous part, not all young mothers are able to get support from programs due to their sensitive characteristics and some programs’ issues. However, our approach is able to improve those problems in three ways. Firstly, it provides a peer group environment for people who have similar experience, issues, and family structure. Thus, it is more possible for them to talk about anything and everything to each other, and they might be able to alleviate their stress from family and society. Moreover, it also provides a number of potentials such as making new friends and encouraging and helping each other. It also creates opportunities to people such as older parents who truly want to help those young mothers because (mobile) internet provides a non-face-to-face communication platform as well as the protection of young parent’s privacy. So, it might be able to reduce or even dissipate the feeling of stress, criticism, and shame among those young mothers.
  
-Plan
+## Plan of Work: 
 In order to achieve the aims of our project. It is divided into several iterations. Each one of iterations has a different purpose, and a number of methods will be used based on what we want to achieve. The detailed plan will be explained below:
  
-•       Part 1: Initial Requirements & Design
+### Part 1: Initial Requirements & Design
 The first step we need to do is to set up the initial requirements for the project. In order to find out what young mothers’ needs and requirements are, there are a few methods we will use in this part. Currently, as described in the domain description, there is no technology or method that can help the young mother to alleviate or solve issues about mental issues, social isolation, and loneliness. However, a number of young parents programs/institutions that can provide help for them. In here, the first method we can use is to review the previously program example and get insight from them. By reading and analysing those programs, we can build several initial requirements based on those programs. Next, as those programs are only focused on a specific issue about young mother. In order to understand the needs of the audiences, we may use the interview method in order to get some useful data. For example, we can interview the target audiences in a specific institution in order to understand what design element we should consider. According to our research, one of the young parents’ support organizations in Brisbane is located in the Kedron.  we can interview the target audience in this location. The possible interview question we can ask will contain what is the most difficulties issue for them as a young mother, do they have difficulties in communicating with the other people, will they try to solve most issues by themselves, do they feel social loneliness while they are staying with other people and so on. This can help us understand the basic needs of the target audiences and what we should consider when we build the design. Lastly, in order to set the initial requirements, the last method we can use here is to ask experts such as people who are working in those programs/institutions which aims at solving the issue of the young mothers. As the expert or professor may have already done a plenty number of the survey in this area, we also can use their survey results as a reference to help us understand the requirements to build our design prototype.
  
 For the design part. In order to decide the form of the prototype and how we planned to build it. The most important thing we need to do in here is to analyse the results from the interview, the insights from previous research and the expert’s suggestion. In here, we need to conclude what is the user’s needs, how the previous program is trying to solve the young mother's issue, and how experts are trying to help them. Based on those results, we can not only consider the form of the prototype, but also include the consideration for the prototype. Ideally, the form of the prototype of our concept is to build a social mobile application to help young mothers. The reason for that is according to the research we have conducted, the most common issue that young mothers have is they are staying at the people who are old than them, they might feel vulnerable, stressful, awkward and lacking confidence so they try to avoid to contact with people. This issue is hard to process as the young mother don’t want to communicate, which means we can’t use the traditional communicate method to help them. However, the mobile application is a good form of design since the young parents can avoid to directly stay with the people who are older than them. Meanwhile, they also don't need to have face-to-face communication and then they can receive help from them.
  
-•       Part 2: Prototype & Evaluation
+### Part 2: Prototype & Evaluation
 Based on the result and the evaluation of the first part, we will form a number of basic core functions for the design. Then, a low-fidelity prototype will be formed based on the structure of the concept and design. It will be built by using Adobe XD. The reason for that is it can create a prototype in a short time, and it can be modified with low cost. Also, we can build an excellent interface and interaction method for the audiences.
  
 In order to test our prototype, we decide to conduct the testing session in Young parent support organizations. This can be done in Brisbane, where the location of the organization is in Kedron. The reason for that is we can directly understand does user understand the concept of our project and how the target audiences think about our idea. Next, the evaluation method for the prototype, interview will be used to ask specific questions, followed with Technology Acceptance Model(TAM), and time to finish a specific task in order to get useful information about the usability issue and the interface issue of our system. As we plan to test the prototype by directly given to the target audiences, the interview is a beneficial way to get enough suggestions from the users about the prototype. At the same time, because we also need to test does the concept of our application can be accepted by the target audiences. Thus, we can use the TAM method. On the other hand, as this is the first prototype, in order to understand the usability issue of our prototype, we can create several scenarios for the target audiences, then ask them to do think-aloud protocol and time to finish a specific task. Both of the evaluation methods can help us understand what usability issue we have about our prototype.
  
-•       Part 3: Iteration & Evaluation
+### Part 3: Iteration & Evaluation
 The Iteration will be a difficult part of developing the prototype. After finished the evaluation of the first prototype, our team need to specify and evaluate what issues we have for the first prototype. At the same time, we also need to consider the usability improvements and the interface improvements in this stage. As the TAM provides us an idea that whether a user can accept our prototype as an ideal solution, we need based on the TAM results and interview results to find out how users are accepting our application, then we will decide how to improve it. Next, based on the result from the time to finish a specific task, we can understand how the user will use our application and what will make them confused while they are testing the prototype. This step can help us improve the usability of the prototype. In conclusion, in this part, the team will aim at improving the usability problem of the prototype, and we also need to improve how to make the user use our application more frequently based on all the analyzation of evaluation method above.
  
 The evaluation for the iteration will be similar to the first prototype. The evaluation method we will still use think-aloud, time to finish a specific task and interview. However, in this step, we can use the System Usability Scale (SUS) and pluralistic walkthrough in this part. The SUS is used to test how frequently and how easily can people use our prototype. In the last prototype, we have already test does the user can accept our prototype. In this part, we can test after improving the usability of the prototype. Does the user will use our application frequently or not. It can test does the application is an ideal solution to solve the problem domain. Meanwhile, after finished the SUS testing, the interview method can be used here such as ask what kinds of reason will make the user use our prototype frequently. Meanwhile, use the pluralistic walkthrough in this step can help us understand what is the operating action difference between experts and players. It can give us some suggestions in order to better enhance the user experiences of the application.  On the other hand, use the think-aloud, time to finish a specific task and interview method in this part can better improve the interface and usability of our prototype before implementing the final prototype.
  
-Part 4: Final Prototype
+### Part 4: Final Prototype
 After evaluating the results from the Iteration part and the first prototype. We should already have a clear idea of what is the user needs for the application and what they think it should have in the final application prototype. Based on the results from Iteration, after improving the usability issue and interface of the application. Our teams should create a well-function and friendly-use application prototype to allow the target audience to use. In the meantime, the final application prototype also should allow the people outside of the target area to use. For future testing and evaluating, we will form a high-fidelity prototype, and we may use another developing tool to redesign the application. The ideal tool we can use is Proto.io. It is a prototype developing tool and it can achieve many basic functions that exist in the mobile phone, which can enhance the feeling of reality, and It also can help us gain more reliable uses feedback and suggestions. Next, the application also can consider doing the same evaluation step with the iteration in a specific time. By doing those evaluations, the concept of our project can be improved and are more suitable for target users to use.
  
  
-Team
-Zebing Yao (Andy)
+## Introduction to the team
+### Zebing Yao (Andy)
 Zebing is a third year IT student, major in software design and user experience design. He will be responsible for the project management such as set up tasks and goals for each design iteration. Also, Han will assist Zebing to do this part. In addition, Zebing and Simon will help with other members to resolve any conflicts in the team (see third part for detail). For the design of the project, Zebing will be responsible for programming, UX, and UI design. He has a number of strengths such as graphical design, user experience design, and always think about users. What he aspires for learning through the project is to form a better understanding of how target users could be tested, and how to connect collected data to the design tighter.
 
-Zihan Mo (Han)
+### Zihan Mo (Han)
 Han is a third year IT student, major in user experience design. He is responsible for the management of the team GitHub such as checking code/code quality, report errors, and monitor each member’s branches. Moreover, Han will work with Zebing to design and implement user interaction. Also, Han and Simon will focus on the research of the domain, and sort out important insights. Then, we will form potential solutions and ideas based on those insights.
 
 The key strength of him is his experiences in making prototype, and he is familiar with many testing and evaluation methods which can be used in this course. He hope learn how to research certain group of people and learn more about the relationship between mobile technologies and social groups. He also want to get more familiar with using Github to make group project.
 
-Yizhou Jingma (Simon)
+### Yizhou Jingma (Simon)
 Simon is a third-year IT student, major in the software information system.
 
 Simon will work with Zebing to handle all conflicts within the team, and Simon will focus on the research of the domain. In addition, Simon will work on the user interface design and database design. On the other hand, Simon has experienced and held a number of user testing sessions before. So, Simon will be responsible for the management of the testing session with three other members. 
@@ -68,7 +68,7 @@ The key strength of him is good at discussion, prototype test, evaluate the test
 
 During the whole semester, he hopes to learn some techniques that can be used to build a social mobile application. At the same time, he also wants to learn what should consider when designing a social mobile application, and the human interaction principle for a mobile application.
  
-YuBo Zhuo (Toby)
+### YuBo Zhuo (Toby)
 Toby is a third year IT student, majoring in user experience design.
 
 He will be mainly focused on the design of UI and UX (i.e. interface, image, building structure). Also, he will provide advice to other members who formed interface design drafts. Then, it might be better for us to improve our design based on his advice. Moreover, if the design of the project involves database construction, then Toby will be responsible for that part.
@@ -76,35 +76,34 @@ He will be mainly focused on the design of UI and UX (i.e. interface, image, bui
 The key strength of him is the experience of UI/UX design and the ability to manage background, like participate in UI/UX and build background data design and complete the functional analysis of App, in the process of App production.  And use strong communication to consult some experienced or authoritative people for some reference. And Toby wants to learn the coding design and database management on App from this process of making an application. 
 
 
-Score
-Strengths within the team:
+## SCORE analysis
+
+### Strengths within the team:
 Our team has a number of strengths. Firstly, all of us have experienced a number of design projects before and formed a strong basic skills for UX/UI/programming, which means the design steps of the project can be smoothly conducted though a number of issues/problems might occur. Even there is a tricky thing happened such as coding, we would search around on the internet and find out the potential solution or ask tutors rather than leave it until the end of the design iteration. Also, we all have positive attitudes to given tasks, team cooperation, and team communication. For example, when we were trying to decide the domain, although there were a number of different opinions, all of us were able to try to listen to other members’ opinions first, and compared it with our own ideas. Then, we made better choices based on our comprehensive abilities, skills, and how other members think about it. Moreover, work ethic can be well conducted. Although some parts of the project are hard to be conducted, such as the target user interview since young mothers might not able to be found or they might not be willing to cooperate with us, we will not fake any data or force participants to cooperate with us even it is hard. We all like challenges. For us, it is a challenged task which could improve our social interaction skills, communication skills, and problems solving skills.
  
-Strengths around the project concept:
+### Strengths around the project concept:
 The key strength around the project concept is we have already done lots of research on this domain area and we have a clear view of the problem space. Our concept also encourages social communication among target users. Also, there are two related organizations in Brisbane, which means we are able to easily get related resources by getting help from them.
  
-Challenges within the team:
+### Challenges within the team:
 As foreign students, English is not the first language for all of us and it will become a major challenge for us. It may take more time for us to do further research and evaluation. We may face some difficulties when we interviewing our users or communicate with young parent program providers. Our team also don’t have much experience in building mobile application, it may take us longer to build a mobile application because we have to learn how to use a new system first.
  
-Challenges around the project:
+### Challenges around the project:
 Our target users are young mothers. It is hard for us to access this group of people because the group size is small, it is hard to recognize them, and they might not be willing to cooperate with us. So, it may be difficult for us to interview them and let them test our prototype. Also, whether young mothers are willing to share their experience can be seen as another challenge, since research shows that this group of people are more likely to feel others’ criticism, some of them might feel stressful and awkward when they stay with others.
  
-Options:
-Opportunities:
+
+### Opportunities:
 We have found some organizations in Brisbane which provides support to young parents and that can be seen as an opportunity for us to do further research and test our prototype, since we are able to find more target users in such organizations. Staff in these organizations can also share with us their experiences of getting along with young mothers, and that will help us explore our problem space.
  
-Risks:
+### Risks:
 Although the parenting support organizations may help us conduct further research and test our prototype. These organizations may refuse to provide information of their clients because of privacy issues. There are also a limited number of young mothers in these organizations and the majority of them may be from the same cultural background, so the information we get may not be accurate enough to represent young mothers group. We may misunderstand this group and choose wrong design direction because of the biases from some mothers.
  
-Responses:
+### Responses:
 Young mother may become more adapt to society after using our application, it is because they can easily find their own social group, and share their experience among this group, young mother might be able to alleviate their stress from family and society. Moreover, it also provides a number of potentials such as making new friends and encouraging and helping each other.
- 
 Society may pay more attention to this social group and get to know more about the situation of young mothers. More policies may be introduced to support this group of people.
- 
 Current parenting support organizations may also think about the situation of young parents and focus more on their social exclusion and mental illness problems.
  
  
-Reference
+## Reference
 Baker, S., Sanders, M. R. & Morawska, A. ‘Who Uses Online Parenting Support? A Cross-Sectional Survey Exploring Australian Parents’ Internet Use for Parenting’. SpringerLink, no. 3 (March 2017): 916–27.
 https://link-springer-com.ezproxy.library.uq.edu.au/article/10.1007/s10826-016-0608-1.
  
