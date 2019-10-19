@@ -1,4 +1,3 @@
-# Prototype Explanation
 
 ## Login & Registration
 
