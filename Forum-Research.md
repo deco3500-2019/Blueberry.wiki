@@ -2,7 +2,7 @@ On the other hand, the study of online forums for young mothers could be an effi
 https://community.whattoexpect.com/forums/young-moms.html
 
 There are 170 threads posted between 1/1/2019 and 1/10/2019, and there are three interesting findings:
-## 1. Common topics: 
+1. Common topics: 
 
 * Looking for friends who are also young mothers (Snapchat group/Instagram/Same city/Similar age) which comprised 28.2% (48 posts) of the total (Some cases relate to loneliness).
 
