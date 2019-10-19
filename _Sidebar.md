@@ -7,7 +7,12 @@
 * [Forum Research](https://github.com/deco3500-2019/Blueberry/wiki/Forum-Research)
 * [Requirement & Concept update](https://github.com/deco3500-2019/Blueberry/wiki/Requirement-&-Concept-update)
 
-**Part 3: Low-fidelity-prototype**
+**Part 3: First Design Iteration**
+* [Prototype Explanation](https://github.com/deco3500-2019/Blueberry/wiki/Program-Research)
+* [Testing Plan](https://github.com/deco3500-2019/Blueberry/wiki/Program-Research)
+* [Paper Prototype Testing Result & Improvement](https://github.com/deco3500-2019/Blueberry/wiki/Program-Research)
+* [Personas, Scenario, and requirement update](https://github.com/deco3500-2019/Blueberry/wiki/Program-Research)
+
 **Part 4: Middle-fidelity-prototype**
 **Part 4: High-fidelity-prototype**
 
