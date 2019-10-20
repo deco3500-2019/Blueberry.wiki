@@ -16,7 +16,7 @@
 **Part 4: Second Design Iteration**
 * [Middle-Fidelity Prototype Explanation](https://github.com/deco3500-2019/Blueberry/wiki/Middle-Prototype-Explanation)
 * [Testing Plan](https://github.com/deco3500-2019/Blueberry/wiki/Testing-Plan-2)
-* [Prototype Testing Result & Improvement](https://github.com/deco3500-2019/Blueberry/wiki/Prototype-Explanation)
+* [Prototype Testing Result & Improvement]()
 
 **Part 5: High-fidelity-prototype**
 
