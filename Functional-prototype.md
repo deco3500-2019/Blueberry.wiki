@@ -9,7 +9,9 @@ Since we got positive feedback for our Middle-Fidelity Prototype, the majority o
 * Open Android Studio
 * Choose ‘open an existing project’ and select our project file
 * Project will be automatically built by Android studio
-![](file:///C:/Users/mozihan/Desktop/3500/img/ad.png)
+![](https://imgur.com/bBXHAQM)
+![](https://imgur.com/nrQ9pzK)
+
 
 
 3. Download our project into an Android device.
