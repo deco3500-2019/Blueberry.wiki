@@ -9,6 +9,7 @@ Since we got positive feedback for our Middle-Fidelity Prototype, the majority o
 * Open Android Studio
 * Choose ‘open an existing project’ and select our project file
 * Project will be automatically built by Android studio
+![](http://www.360doc.com/content/12/0509/14/9934_209728785.shtml)
 
 3. Download our project into an Android device.
 * Turn on the developer mode in your Android device.
