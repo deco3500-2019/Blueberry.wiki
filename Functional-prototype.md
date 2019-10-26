@@ -9,16 +9,16 @@ Since we got positive feedback for our Middle-Fidelity Prototype, the majority o
 * Open Android Studio
 * Choose ‘open an existing project’ and select our project file
 * Project will be automatically built by Android studio
-![](https://imgur.com/bBXHAQM)
-![](https://imgur.com/nrQ9pzK)
-
+![](https://github.com/deco3500-2019/Blueberry/blob/master/androidstudio.png)
 
 
 3. Download our project into an Android device.
 * Turn on the developer mode in your Android device.
 * Connect your Android device to your PC with a USB cable
 * Wait until your device showed on Android Studio.
+![](https://github.com/deco3500-2019/Blueberry/blob/master/ww.png)
 * Click the run button.
+![](https://github.com/deco3500-2019/Blueberry/blob/master/222.png)
 * You can see our application is running on your device after a while.
 
 ## How to use:
