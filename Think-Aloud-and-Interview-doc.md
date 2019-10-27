@@ -115,6 +115,64 @@ Yes, as I just mention, It will be better to put the search friends function to 
 
 # Participant 3:
 
+## Talk Aloud Notes:
+
+Task 1:
+
+‘I think I am unable to login since I don’t have any account, I need to click the sign up to create account, and system will ask me to input my personal detail and there will be a create account button and I can click the button to complete my registration.’
+
+Task 2:
+
+‘The group page looks good … Now, I need to add a friend, emm, there is no button on this page, I should move back to the last page. Maybe this one … Yeah … my friend’s name … submit. All good. (Looking around the page) Emm, where is the friend I just added, oh, that's here, that's not that easy to see’
+
+Task 3:
+
+‘Forum page? Where it is ... Emm. The second one? Oh, it is ... Now, I need to check one post. This page is quite clear, this is the post, and they are replies. All good’
+ 
+Task 4:
+
+‘I need to click the icon (activity icon) to move to the activity interface, there will be a list of activities to choose, I can click one of activities and there will be a pop up screen with a join button on it.
+ 
+## Interview responses:
+
+_Q1. Is there any unfamiliar icon you saw during the testing?_
+
+I cannot understand the second and third menu if you did not tell me the task.
+
+_Q1-1. Do you think it is difficult to find friends by using this function?_
+
+No, I think the function can help young mother easily find a group and add friend easily, they don’t need to find groups by themselves.
+ 
+_Q1-2. Is it difficult for you to find out the friend on the page?_
+
+Yes, it is. I just kept looking at the social groups part on the top, I did not realise there are something else down there.
+
+ 
+_Q2. Do you think the forum function is useful?_
+
+Yes, of course, it allow young mother help solve each others’ problem and share stories which may help us reduce the loneliness.
+
+_Q2-1. In which way the forum can help young mothers?_
+
+We can share stories about kids and our life, and also learn how to keep healthy from other mum, or even learn some  experience about cooking food.
+
+_Q2-2. Do you think the forum page can be easily navigated?_
+
+It’s look good, but it will be better to filter these content by classifying these posts into different area, so that users can find the posts which they are interested in easily.
+ 
+_Q3. Do the functions “Join activities” can help you make friends and reduce the feeling of loneliness? Why?_
+
+Yes, absolutely, I really like the function, it encourage young mother go out and find more friends which may help improve their mental health.
+
+Q3-1. Anything could be improved in this page?
+
+It is amazing to see events hold around me, but I do not know how far it is from me. I need to copy and location and then search it on google map or something. if it is far away from me then I would not go. I need to know how far it is from me. There are too many information showing on the page after I clicked an event. I want the pop-up message could be clearly separated with the other things on this page.
+ 
+_Q4. Any problems or suggestions when you were experiencing the application?_
+
+I think the it will be better to let user know system has automatically put them into groups, otherwise they may feel confused like me,  it can be done by add a pop up window after user creating a new account. And, it is good to see if there is an add button on the chatting page since people just, you know, try to find the button on this page, but there is nothing. 
+
+
 
 
 
