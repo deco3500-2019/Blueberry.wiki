@@ -55,6 +55,76 @@ _Q5: Any problems or suggestions when you were experiencing the application?_
 
 I suggested that the icon on navigation bar can be redesigned to make it look like forum or activity icon, or add some text under the icon. And for the activity interface, it is hard for me to know the exact location of each activity, I have to check the location on google map and see whether the place is close to me. It will be better to show how far the place is from user’s current location, so that users can easily choose one.
 
+# Participant 2:
+
+## Talk Aloud Notes:
+
+Task 1:
+
+‘Click the sign up, then it brings me to the register page ... type my username, password, age and other personal information. Oh, I also need to input country and state, I think system may use the information to match other users with me.’
+
+Task 2:
+
+‘I think I need to click one of my groups first, and I can add friends by clicking the profile images, (users press one of profile images but no response) Maybe I need to go back, I saw an ‘add icon’ on the home page. (User click the add icon but no response) May be I need to go back to the group. (click around), Oh I need to click the purple one, now I just need to click the add friend button there.’
+ 
+Task 3:
+
+‘Emm, where is the forum ... this one? Nope ... this one ... Got it. I need to click one of them. The forum will be in scroll view and it is a reply button. I like the input bar at bottom, It is easy to reply.’
+
+Task 4:
+
+‘To get to the activity page, I think I need to click the third buttons on the navigation bar to move to that page. This page is nice and clear, I think I only need to click one activity and it will switch to another page to show detailed information and I can join the activity by clicking button on that page.’
+
+## Interview responses:
+
+_Q1. Is there any unfamiliar icon you saw during the testing?_
+
+No. 
+ 
+_Q2. How do you think the function of chatting in social groups?_
+ 
+This function is great, the system automatically put me in the local groups, I don’t have to find some groups by myself, and there will be always enough people in each group because the groups are managed by the system which is great.
+
+_Q2-1. Do you think it is difficult to find friends by using this function?_
+ 
+No, It’s very easy, I can just click any one of them in the group, view their profile and add them as friends easily.
+ 
+_Q2-2. How about the layout of the group list?_
+ 
+After I added a friend, I did not find anything changed in this page at the beginning. It is not that easy to catch if you put it at the bottom.
+ 
+_Q3. Do you think the forum function is useful?_
+ 
+Yes, I like it, I can not only share my experience or problem, but also view others posts which is great, this platform allow young mothers like me help and support with each other. They can know more about each other by using the forum and they can even add friends on this platform at any time.
+
+_Q3-1: In which way the forum can help young mothers?_
+
+There can be lots of ways, for example, young mothers can share their problems and others may give some solutions or advice. And also they can share some experience or share some interesting place or food.
+ 
+_Q3-2: Do you think the forum page can be easily navigated?_
+ 
+Yes, the layout is good and the text is clear, I notice there is a search bar on the top of the page which is good, I can search some topics which I am interested in easily. But before I moved to this page, I was not sure whether or not this icon links to the forum page, I just gave it a try. It is not clear for me.
+ 
+_Q4. Do the functions “Join activities” can help you make friends and reduce the feeling of loneliness? Why?_
+ 
+Yes, this function will be very helpful to me, I really want to go out with my friends but I have to look after my baby. But in this platform, young mothers join activities with their kids since they all have kids, our kids can also have fun and find their friends during these activities.
+ 
+_Q5. Any problems or suggestions when you were experiencing the application?_
+
+Yes, as I just mention, It will be better to put the search friends function to let users search friends. The notification can be added as red number on the group and friend bar to show users how many unread messages. I also recommend the activities can be lists on a map rather than showing the location, since users may not know where the place exactly is, they have to search the location which is not convenient.’
+
+# Participant 3:
+
+
+
+
+
+
+
+
+
+
+
 
 
 
