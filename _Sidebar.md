@@ -12,7 +12,7 @@
 * [Paper Prototype Explanation](https://github.com/deco3500-2019/Blueberry/wiki/Prototype-Explanation)
 * [Testing Plan](https://github.com/deco3500-2019/Blueberry/wiki/Testing-Plan)
 * [Paper Prototype Testing Result & Improvement](https://github.com/deco3500-2019/Blueberry/wiki/Paper-Prototype-Testing)
-* [Personas, Scenario, and requirement update]()
+* [Using Case]()
 
 **Part 4: Second Design Iteration**
 * [Middle-Fidelity Prototype Explanation](https://github.com/deco3500-2019/Blueberry/wiki/Middle-Prototype-Explanation)
