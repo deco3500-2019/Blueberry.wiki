@@ -35,6 +35,7 @@ Since we got positive feedback for our Middle-Fidelity Prototype, the majority o
 5. **Add friends**- Clicking the ‘add friend’ icon on the top right of the chatting page, a pop-up screen will be shown to let you input the user name of others. Click ‘submit’ button to add friend and that user will be added to the friend list on the Social Group Page.
 
 6. **Forum** – Click the forum icon on the navigation bar, it will jump to forum page. You can post their problems or experience by clicking the add icon on the top-right of the page. You can also reply others’ posts by clicking one of posts on the forum page and click the input bar at the button to input message, then click the send button to send that message, and others will see that reply message. Click the go back button to go back to the forum page. You can also click the search bar to search posts that you are interested in or filter posts by using filter bar.
+![](https://github.com/deco3500-2019/Blueberry/blob/master/Untitled-1.png)
 
 7. **Join activity** – Click the activity icon on the navigation bar, it will jump to activity page. You can choose one of activities that you are interested in. There will be a pop-up screen which shows detailed information of that activity. You can  click the join button on that screen to join that activity.
 
