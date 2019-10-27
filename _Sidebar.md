@@ -26,7 +26,7 @@
 
 **Part 6: Document**
 * [Research interview result]()
-* [prototype testing result]()
+* [prototype testing result](https://github.com/deco3500-2019/Blueberry/wiki/Think-Aloud-and-Interview-doc)
 
 
 
