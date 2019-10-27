@@ -1,32 +1,5 @@
 Since we got positive feedback for our Middle-Fidelity Prototype, the majority of participants agreed that the functions of our application can help young mothers reducing the feeling of social isolation and loneliness. We decide to develop our High-Fidelity Prototype based on these functions. So that our High-Fidelity Prototype is similar to Middle-Fidelity Prototype.
 
-## How to install:
-1. Get our project source code
-* Ask us to invite you into our Github
-* Clone the latest vision of our project
-
-2. Import our project into the Android Studio
-* Open Android Studio
-* Choose ‘open an existing project’ and select our project file
-* Project will be automatically built by Android studio
-
-<img src="https://github.com/deco3500-2019/Blueberry/blob/master/androidstudio.png" width="400" height="220">
-
-3. Download our project into an Android device.
-* Turn on the developer mode in your Android device.
-* Connect your Android device to your PC with a USB cable
-* Wait until your device showed on Android Studio.
-
-<img src="https://github.com/deco3500-2019/Blueberry/blob/master/ww.png" width="600" height="90">
-
-
-
-* Click the run button.
-
-<img src="https://github.com/deco3500-2019/Blueberry/blob/master/222.png" width="600" height="90">
-
-* You can see our application is running on your device after a while.
-
 ## How to use:
 
 1. **Login**- Once the application is running on your device, the login page will be shown, if it is the first time you use our app, you need to click the signup button to create a new account.
@@ -60,3 +33,31 @@ Since we got positive feedback for our Middle-Fidelity Prototype, the majority o
 7. **Join activity** – Click the activity icon on the navigation bar, it will jump to activity page. You can choose one of activities that you are interested in. There will be a pop-up screen which shows detailed information of that activity. You can  click the join button on that screen to join that activity.
 <img src="https://github.com/deco3500-2019/Blueberry/blob/master/activity.png" width="200" height="400">
 <img src="https://github.com/deco3500-2019/Blueberry/blob/master/join.png" width="200" height="400">
+
+
+## How to install:
+1. Get our project source code
+* Ask us to invite you into our Github
+* Clone the latest vision of our project
+
+2. Import our project into the Android Studio
+* Open Android Studio
+* Choose ‘open an existing project’ and select our project file
+* Project will be automatically built by Android studio
+
+<img src="https://github.com/deco3500-2019/Blueberry/blob/master/androidstudio.png" width="400" height="220">
+
+3. Download our project into an Android device.
+* Turn on the developer mode in your Android device.
+* Connect your Android device to your PC with a USB cable
+* Wait until your device showed on Android Studio.
+
+<img src="https://github.com/deco3500-2019/Blueberry/blob/master/ww.png" width="600" height="90">
+
+
+
+* Click the run button.
+
+<img src="https://github.com/deco3500-2019/Blueberry/blob/master/222.png" width="600" height="90">
+
+* You can see our application is running on your device after a while.
