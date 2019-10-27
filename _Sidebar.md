@@ -5,6 +5,7 @@
 * [Interview, result, and initial requirement](https://github.com/deco3500-2019/Blueberry/wiki/Interview,-result-and-initial-requirement)
 * [Program Research](https://github.com/deco3500-2019/Blueberry/wiki/Program-Research)
 * [Forum Research](https://github.com/deco3500-2019/Blueberry/wiki/Forum-Research)
+* [Why is Mobile Technology suitable?](https://github.com/deco3500-2019/Blueberry/wiki/mobile)
 * [Requirement & Concept update](https://github.com/deco3500-2019/Blueberry/wiki/Requirement-&-Concept-update)
 
 **Part 3: First Design Iteration**
