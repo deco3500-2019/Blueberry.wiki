@@ -20,7 +20,7 @@
 * [SUS]()
 
 **Part 5: Showcase**
-* [Functional prototype]()
+* [Functional prototype](https://github.com/deco3500-2019/Blueberry/wiki/HF-prototype-explaination)
 * [Poster and Brochure]()
 * [Feedback from the showcase]()
 
