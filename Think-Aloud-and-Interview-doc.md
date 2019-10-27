@@ -173,6 +173,61 @@ _Q4. Any problems or suggestions when you were experiencing the application?_
 I think the it will be better to let user know system has automatically put them into groups, otherwise they may feel confused like me,  it can be done by add a pop up window after user creating a new account. And, it is good to see if there is an add button on the chatting page since people just, you know, try to find the button on this page, but there is nothing. 
 
 
+# Participant 4:
+
+## Talk Aloud Notes:
+
+Task 1:
+
+Well, sign up an account first. Email, username ... okay. Submit, then.
+
+Task 2:
+
+Three groups here, BNE chatting room looks good. Click the name, now I moved to the chatting room. Let me send a message. Alright, I like it. Now, I should add a friend, move back to the previous page. Click the add button, type a name here. All good.
+ 
+ 
+Task 3:
+
+Now, I need to check a post. Emm, I think there is nothing else in this page. What about this one here. Click the first post, click the box at the bottom, reply...
+ 
+Task 4:
+I think this icon is for the activity. There are several events here. Click the first one here. Alright, but where should I have a look for the event that I have joined in?
+
+## Interview responses:
+
+_Q1. Is there any unfamiliar icon you saw during the testing?_
+        
+Well, I think all the icons are pretty good. And easy to understand 
+
+_Q2. How do you think the function of chatting in social groups?_
+
+Well in my opinion, I think you guys didn’t describe clearly why there is some group chat display when I first time join in.
+
+_Q3. Do you think it is difficult to find friends by using this function?_
+
+A little bit, because the some group chat will contain a larger number of the group members inside. If you want to find a friend from them, it will be too difficult as sometimes you don’t want to have a look for a large number of messages. You should allow users to find a friend by entering his ID, that can help the user easily add friend. Or alternative, find friend when they are in an events. That one probably will be easier than this one.
+ 
+_Q4. How about the layout of the group list?_
+
+I think it is pretty good. Easy for people to understand
+ 
+_Q5. Do you think the forum function is useful?_
+
+Well, I think it is pretty useful. Sometimes If I only ask the question in the group chat. Maybe I will not get responses from it as it only contains a limited number of people. However, the post is sent to the people that lived in all over the world. I can get many responses from them. So I think it is pretty useful
+ 
+_Q5-1. Do you think the forum page can be easily navigated?_
+
+Yes, I think I can find the post that I want easily. However, you can create a function which is to filter the post by the title or types. So that we can easily navigate to the posts we are looking for.
+ 
+_Q6. Does the function “Join activities” can help you make friends and reduce the feeling of loneliness? Why?_
+
+I think it can help me. Since it is really hard to find an events on the Internet, especially for the young mother. Thus, The join activities provide an opportunity for them to get in touch with the people who have similar experiences. So I think they can easily made friends here and also reduce the feeling of loneliness.
+
+_Q7: Anything could be improved on the activity page?_
+
+Everything is good but I want to know which activity I joined in because there is no any hint or message on the page that telling me which one I joined.
+
+
 
 
 
