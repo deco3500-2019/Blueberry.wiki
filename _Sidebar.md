@@ -25,7 +25,7 @@
 * [Feedback from the showcase]()
 
 **Part 6: Document**
-* [Research interview result]()
+* [Research interview result](https://github.com/deco3500-2019/Blueberry/wiki/Interview,-result-and-initial-requirement)
 * [prototype testing result](https://github.com/deco3500-2019/Blueberry/wiki/Think-Aloud-and-Interview-doc)
 
 
