@@ -21,7 +21,7 @@
 
 **Part 5: Showcase**
 * [Functional prototype](https://github.com/deco3500-2019/Blueberry/wiki/HF-prototype-explaination)
-* [Poster and Brochure]()
+* [Poster and Brochure](https://github.com/deco3500-2019/Blueberry/wiki/Poster-and-Brochure)
 * [Feedback from the showcase](https://github.com/deco3500-2019/Blueberry/wiki/showcase)
 
 **Part 6: Document**
