@@ -1,4 +1,4 @@
-Since we got positive feedback for our Middle-Fidelity Prototype, the majority of participants agreed that the functions of our application can help young mothers reducing the feeling of social isolation and loneliness. We decide to develop our High-Fidelity Prototype based on these functions. So that our High-Fidelity Prototype is similar to Middle-Fidelity Prototype.
+Since we got positive feedback for our Middle-Fidelity Prototype, the majority of participants agreed that the functions of our application can help young mothers reduce the feeling of social isolation and loneliness. We decide to develop our High-Fidelity Prototype based on these functions. So that our High-Fidelity Prototype is similar to Middle-Fidelity Prototype.
 
 ## How to use:
 
